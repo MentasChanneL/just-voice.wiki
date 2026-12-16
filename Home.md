@@ -1,4 +1,4 @@
 Welcome to the just-voice wiki!
 
 ## Страницы:
-- [JustVoice API](url)
+- [HTTP API](https://github.com/MentasChanneL/just-voice/wiki/HTTP-API)
